@@ -1,0 +1,92 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: #f4f6f8;
+}
+
+/* HEADER */
+.admin-header {
+    background: #111;
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+
+/* MAIN CONTAINER */
+.admin-container {
+    display: flex;
+    gap: 20px;
+    padding: 20px;
+}
+
+/* ADD NEWS BOX */
+.add-news-box,
+.manage-news-box {
+    background: white;
+    padding: 20px;
+    border-radius: 6px;
+    width: 50%;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.add-news-box h2,
+.manage-news-box h2 {
+    margin-bottom: 15px;
+}
+
+/* FORM INPUTS */
+#newsForm input,
+#newsForm textarea {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 10px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+
+#newsForm textarea {
+    height: 80px;
+}
+
+/* BUTTON */
+#newsForm button {
+    background: #007bff;
+    color: white;
+    padding: 10px;
+    border: none;
+    cursor: pointer;
+    border-radius: 4px;
+}
+
+#newsForm button:hover {
+    background: #0056b3;
+}
+
+/* ADMIN NEWS LIST */
+.admin-news-item {
+    border-bottom: 1px solid #ddd;
+    padding: 10px 0;
+}
+
+.admin-news-item h4 {
+    font-size: 14px;
+}
+
+.admin-news-item button {
+    margin-top: 5px;
+    background: red;
+    color: white;
+    border: none;
+    padding: 5px 8px;
+    cursor: pointer;
+    border-radius: 3px;
+}
+
+.admin-news-item button:hover {
+    background: darkred;
+}

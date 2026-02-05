@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Admin Dashboard | News Today</title>
+
+    <!-- Admin-specific CSS -->
+    <link rel="stylesheet" href="admin.css">
+</head>
+<body>
+
+<!-- ADMIN HEADER -->
+<header class="admin-header">
+    <h1>Admin Dashboard</h1>
+    <p>Manage News Content</p>
+</header>
+
+<!-- MAIN CONTAINER -->
+<section class="admin-container">
+
+    <!-- ADD NEWS FORM -->
+    <div class="add-news-box">
+        <h2>Add News</h2>
+
+        <form id="newsForm">
+            <input type="text" id="title" placeholder="News Title" required>
+
+            <textarea id="description" placeholder="News Description" required></textarea>
+
+            <input type="text" id="source" placeholder="News Source" required>
+
+            <input type="text" id="image" placeholder="Image path (images/1.jpg)">
+
+            <input type="text" id="link" placeholder="News Link (URL)">
+
+            <button type="submit">Add News</button>
+        </form>
+    </div>
+
+    <!-- MANAGE NEWS SECTION -->
+    <div class="manage-news-box">
+        <h2>Manage News</h2>
+
+        <!-- News list will be loaded from admin.js -->
+        <div id="adminNewsList"></div>
+    </div>
+
+</section>
+
+<!-- Admin JavaScript -->
+<script src="admin.js"></script>
+
+</body>
+</html>
